@@ -82,8 +82,8 @@
 * Precondition: 
   - There is at least one number plate request has been successfully submitted to policemen. 
 * Input definition:
- - A user who has Anonymous role login.
- - The user navigates to taskList page.
+ 1. A user who has Anonymous role login.
+ 2. The user navigates to taskList page.
 * Output definition: 
   There is no number plate task show up on the tasklist page.
 
@@ -93,8 +93,8 @@
 * Precondition: 
   - There is at least one number plate request has been successfully submitted to policemen. 
 * Input definition:
- - A user who has Anonymous role login.
- - The user navigates to taskList page.
+ 1. A user who has Anonymous role login.
+ 2. The user navigates to taskList page.
 * Output definition: 
   The tasks show up at the tasklist pages.
 
@@ -105,10 +105,10 @@
 * Precondition: 
   - There is at least one number plate request(has inputted email field) has been successfully submitted to policemen. 
 * Input definition:
- - A user who has Policemen role login.
- - The user navigates to taskList page.
- - The user picks up a number plate request from tasklist page.
- - User hit the "approve" button and "yes" on confirming dialog.
+ 1. A user who has Policemen role login.
+ 2. The user navigates to taskList page.
+ 3. The user picks up a number plate request from tasklist page.
+ 4. User hit the "approve" button and "yes" on confirming dialog.
 * Output definition: 
   Success message shows up on the screen. 
 
@@ -119,10 +119,10 @@
 * Precondition: 
   - There is at least one number plate request(has not inputted email field) has been successfully submitted to policemen. 
 * Input definition:
- - A user who has Anonymous role login.
- - The user navigates to taskList page.
- - The user picks up a number plate request from tasklist page.
- - User hit the "approve" button and "yes" on confirming dialog.
+ 1. A user who has Anonymous role login.
+ 2. The user navigates to taskList page.
+ 3. The user picks up a number plate request from tasklist page.
+ 4. User hit the "approve" button and "yes" on confirming dialog.
 * Output definition: 
   Error message shows up on the screen 
 ### 8. The request number deleted after Police rejected/approved
@@ -131,11 +131,11 @@
 * Precondition: 
   - There is at least one number plate request has been successfully submitted to policemen. 
 * Input definition:
- - A user who has Anonymous role login.
- - The user navigates to taskList page.
- - The user picks up a number plate request from tasklist page.
- - User hit the "approve" button and "yes" on confirming dialog.
- - Redirect to the tasklist page.
+ 1. A user who has Anonymous role login.
+ 2. The user navigates to taskList page.
+ 3. The user picks up a number plate request from tasklist page.
+ 4. User hit the "approve" button and "yes" on confirming dialog.
+ 5. Navigate to the tasklist page.
 * Output definition: 
   The request no longer showed up on tasklist page.
 
@@ -145,11 +145,11 @@
 * Precondition: 
   - There is at least one number plate request(has inputted email field with value = ) has been successfully submitted to policemen. 
 * Input definition:
- - A user who has Anonymous role login.
- - The user navigates to taskList page.
- - The user picks up a number plate request from task list page.
- - User hit the "approve" button and "yes" on confirming dialog.
- - Navigate to ... and log in with email = 
+ 1. A user who has Anonymous role login.
+ 2. The user navigates to taskList page.
+ 3. The user picks up a number plate request from task list page.
+ 4. User hit the "approve" button and "yes" on confirming dialog.
+ 5. Navigate to ... and log in with email = 
 * Output definition: 
    Receive and email with content: 
   Your [information about requet] for new number 99X9-999.99 has been **APPROVED** by Police.
@@ -161,11 +161,11 @@
 * Precondition: 
   - There is at least one number plate request(has inputted email field with value = ) has been successfully submitted to policemen. 
 * Input definition:
- - A user who has Anonymous role login.
- - The user navigates to taskList page.
- - The user picks up a number plate request from task list page.
- - User hit the "reject" button and "yes" on confirming dialog.
- - Navigate to ... and log in with email = 
+ 1. A user who has Anonymous role login.
+ 2. The user navigates to taskList page.
+ 3. The user picks up a number plate request from task list page.
+ 4. User hit the "reject" button and "yes" on confirming dialog.
+ 5. Navigate to ... and log in with email = 
 * Output definition: 
    Receive and email with content: 
   Your [information about requet] for new number 99X9-999.99 has been **REJECTED** by Police.
